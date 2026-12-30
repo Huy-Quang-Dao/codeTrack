@@ -1,0 +1,8 @@
+{
+  "dance1_subject3": {
+    "clip": "dance1_subject3",
+    "start_s": 8.2,
+    "end_s": 26.8,
+    "params": "config/dance1_subject3.params"
+  }
+}

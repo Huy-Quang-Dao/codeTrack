@@ -1,0 +1,9 @@
+# Generated from LAFAN1. Its licence does not allow sharing modified versions.
+data/
+build/
+external/
+*.mp4
+!media/*.mp4
+__pycache__/
+*.pyc
+.venv/
