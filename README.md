@@ -1,6 +1,6 @@
 # CodeTrack
 
-**A real Unitree G1 dances 18.6 s of LAFAN1. The tracker is a short C++ feedback law: no neural network, 0 s of training.**
+**Humanoid motion tracking with a short C++ feedback law: no neural network in the tracker, 0 s of training. Tried on one LAFAN1 dance, in simulation and on a Unitree G1.**
 
 [![Simulation on the left, real Unitree G1 on the right](media/sim_vs_real.gif)](media/sim_vs_real.mp4)
 
@@ -102,7 +102,7 @@ If CodeTrack helps your work, please cite it:
 
 ```bibtex
 @misc{dao2026codetrack,
-  title  = {CodeTrack: A Real Unitree G1 Dances LAFAN1 with a Feedback Law and No Neural Network in the Tracker},
+  title  = {CodeTrack: Humanoid Motion Tracking with a Simple Feedback Law},
   author = {Dao, Quang Huy},
   year   = {2026},
   url    = {https://github.com/Huy-Quang-Dao/codeTrack}

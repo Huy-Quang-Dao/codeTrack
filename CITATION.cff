@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: If you use CodeTrack, please cite it as below.
 type: software
-title: "CodeTrack: A Real Unitree G1 Dances LAFAN1 with a Feedback Law and No Neural Network in the Tracker"
+title: "CodeTrack: Humanoid Motion Tracking with a Simple Feedback Law"
 authors:
   - family-names: Dao
     given-names: Quang Huy
