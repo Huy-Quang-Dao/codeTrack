@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: If you use CodeTrack, please cite it as below.
+type: software
+title: "CodeTrack: A Real Unitree G1 Dances LAFAN1 with a Feedback Law and No Neural Network in the Tracker"
+authors:
+  - family-names: Dao
+    given-names: Quang Huy
+date-released: "2026-12-30"
+url: https://github.com/Huy-Quang-Dao/codeTrack
+repository-code: https://github.com/Huy-Quang-Dao/codeTrack
+keywords:
+  - heuristic learning
+  - humanoid robot
+  - whole-body control
+  - motion tracking
+  - sim2real

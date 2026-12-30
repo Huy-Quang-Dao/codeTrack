@@ -95,3 +95,33 @@ This code moves a 35 kg robot. Test in simulation first, hang the robot from a g
 - [unitree_mujoco](https://github.com/unitreerobotics/unitree_mujoco), [unitree_rl_lab](https://github.com/unitreerobotics/unitree_rl_lab) and [MuJoCo](https://github.com/google-deepmind/mujoco).
 
 LAFAN1 is under CC BY-NC-ND 4.0, which does not allow sharing modified versions. This repository therefore contains no motion data: `setup.sh` downloads the clip and builds the reference on your computer.
+
+## Citation
+
+If CodeTrack helps your work, please cite it:
+
+```bibtex
+@misc{dao2026codetrack,
+  title  = {CodeTrack: A Real Unitree G1 Dances LAFAN1 with a Feedback Law and No Neural Network in the Tracker},
+  author = {Dao, Quang Huy},
+  year   = {2026},
+  url    = {https://github.com/Huy-Quang-Dao/codeTrack}
+}
+```
+
+Please also cite LAFAN1, the source of the motion:
+
+```bibtex
+@article{harvey2020robust,
+  title   = {Robust Motion In-Betweening},
+  author  = {Harvey, F{\'e}lix G. and Yurick, Mike and Nowrouzezahrai, Derek and Pal, Christopher},
+  journal = {ACM Transactions on Graphics (Proceedings of ACM SIGGRAPH)},
+  volume  = {39},
+  number  = {4},
+  year    = {2020}
+}
+```
+
+## Disclaimer
+
+This is an independent project. It is not affiliated with or endorsed by Unitree or Ubisoft.
